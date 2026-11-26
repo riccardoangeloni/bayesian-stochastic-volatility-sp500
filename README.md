@@ -32,12 +32,12 @@ We compare four nested Bayesian models estimated via Markov Chain Monte Carlo (M
 * **In-Sample Overfitting vs. Out-of-Sample Stability:** While the non-stationary *SV Random Walk* minimizes in-sample DIC (`-6168.23`), its lack of mean-reversion causes predictive variance ($\text{Var}(h_{t+k}) = k \sigma_\eta^2$) to diverge out-of-sample. The stationary **SV Student-$t$** model achieves the optimal balance between in-sample fit and out-of-sample forecast stability (using posterior medians to account for log-normal skewness).
 
 ### Results Summary (In-Sample & Out-of-Sample: June 2023 – Jan 2024)
-| Model | In-Sample DIC | OOS RMSE (Posterior Mean) | OOS RMSE (Posterior Median) | Predictive Variance |
-| :--- | :---: | :---: | :---: | :---: |
-| **Constant Volatility** | -5647.90 | — | — | Constant |
-| **SV Normal** | -6158.39 | — | — | Stationary |
-| **SV Student-$t$** | -6165.50 | **0.0077** | 0.0064 | **Bounded / Stationary** |
-| **SV Random Walk** | **-6168.23** | 0.0100 | **0.0050** | Divergent ($O(k)$) |
+| Model | In-Sample DIC | OOS RMSE (Posterior Mean) | OOS RMSE (Posterior Median) |
+| :--- | :---: | :---: | :---: |
+| **Constant Volatility** | -5647.90 | — | — |
+| **SV Normal** | -6158.39 | — | — |
+| **SV Student-$t$** | -6165.50 | **0.0077** | 0.0064 |
+| **SV Random Walk** | **-6168.23** | 0.0100 | **0.0050** |
 
 ---
 
